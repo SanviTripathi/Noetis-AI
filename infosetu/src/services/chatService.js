@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "/api";
 
 async function parseResponse(response) {
   const data = await response.json().catch(() => ({}));
